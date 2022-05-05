@@ -16,6 +16,13 @@ allOf:
   - $ref: ethernet-phy.yaml#
 
 properties:
+  adi,phy-mode-override:
+    $ref: /schemas/types.yaml#/definitions/string
+    description: |
+      Override phy-mode property for adin. This is useful when a single device tree
+      supports an adin PHY (e.g. ADIN1300) or another PHY (e.g. AR8033) at the same
+      address, but they require different phy-modes.
+
   adi,rx-internal-delay-ps:
     description: |
       RGMII RX Clock Delay used only when PHY operates in RGMII mode with
@@ -67,6 +74,7 @@ examples:
 
             adi,rx-internal-delay-ps = <1800>;
             adi,tx-internal-delay-ps = <2200>;
+            adi,phy-mode-override = "rgmii-id";
         };
     };
   - |

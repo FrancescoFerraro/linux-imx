@@ -20,6 +20,14 @@
 	};
 };
 
+&ethphy0 {
+	ti,min-output-impedance;
+};
+
+&ethphy1 {
+	ti,min-output-impedance;
+};
+
 &fec1 {
 	/*
 	 * The required RGMII TX and RX 2ns delays are implemented directly

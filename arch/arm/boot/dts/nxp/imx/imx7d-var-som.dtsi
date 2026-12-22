@@ -528,12 +528,14 @@
 	pinctrl_wlan: wlangrp {
 		fsl,pins = <
 			MX7D_PAD_LPSR_GPIO1_IO04__GPIO1_IO4		0x09
+			MX7D_PAD_LPSR_GPIO1_IO03__OSC32K_32K_OUT	0xb0
 		>;
 	};
 
 	pinctrl_wlan_sleep: wlan-sleepgrp {
 		fsl,pins = <
 			MX7D_PAD_LPSR_GPIO1_IO04__GPIO1_IO4		0x10
+			MX7D_PAD_LPSR_GPIO1_IO03__OSC32K_32K_OUT	0x10
 		>;
 	};
 };

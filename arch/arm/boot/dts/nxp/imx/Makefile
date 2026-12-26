@@ -612,6 +612,22 @@ dtb-$(CONFIG_SOC_IMX7D) += \
 	imx7s-mba7.dtb \
 	imx7s-warp.dtb
 
+imx7d-var-som-emmc-mx7customboard-m4-dtbs := imx7d-var-som-emmc-mx7customboard.dtb imx7d-var-som-m4.dtbo
+imx7d-var-som-emmc-wm8731-mx7customboard-m4-dtbs := imx7d-var-som-emmc-wm8731-mx7customboard.dtb imx7d-var-som-m4.dtbo
+imx7d-var-som-nand-mx7customboard-m4-dtbs := imx7d-var-som-nand-mx7customboard.dtb imx7d-var-som-m4.dtbo
+imx7d-var-som-nand-wm8731-mx7customboard-m4-dtbs := imx7d-var-som-nand-wm8731-mx7customboard.dtb imx7d-var-som-m4.dtbo
+imx7d-var-som-v2-emmc-mx7customboard-m4-dtbs := imx7d-var-som-v2-emmc-mx7customboard.dtb imx7d-var-som-m4.dtbo
+imx7d-var-som-v2-nand-mx7customboard-m4-dtbs := imx7d-var-som-v2-nand-mx7customboard.dtb imx7d-var-som-m4.dtbo
+
+dtb-$(CONFIG_SOC_IMX7D) += \
+	imx7d-var-som-m4.dtbo \
+	imx7d-var-som-emmc-mx7customboard-m4.dtb \
+	imx7d-var-som-emmc-wm8731-mx7customboard-m4.dtb \
+	imx7d-var-som-nand-mx7customboard-m4.dtb \
+	imx7d-var-som-nand-wm8731-mx7customboard-m4.dtb \
+	imx7d-var-som-v2-emmc-mx7customboard-m4.dtb \
+	imx7d-var-som-v2-nand-mx7customboard-m4.dtb
+
 imx7d-var-som-v2-emmc-bt-sco-mx7customboard-dtbs := imx7d-var-som-v2-emmc-mx7customboard.dtb imx7d-var-som-bt-sco.dtbo
 imx7d-var-som-v2-nand-bt-sco-mx7customboard-dtbs := imx7d-var-som-v2-nand-mx7customboard.dtb imx7d-var-som-bt-sco.dtbo
 

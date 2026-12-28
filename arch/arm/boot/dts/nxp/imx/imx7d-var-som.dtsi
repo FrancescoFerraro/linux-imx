@@ -30,13 +30,6 @@
 		status = "okay";
 	};
 
-	reg_phy_vddio: regulator-phy-vddio {
-		compatible = "regulator-fixed";
-		regulator-name = "vddio-1v8";
-		regulator-min-microvolt = <1800000>;
-		regulator-max-microvolt = <1800000>;
-	};
-
 	reg_vmmc_wl: regulator-vmmc-wl {
 		compatible = "regulator-fixed";
 		regulator-min-microvolt = <3300000>;
@@ -139,7 +132,12 @@
 			reset-gpios = <&gpio5 11 GPIO_ACTIVE_LOW>;
 			reset-assert-us = <20000>;
 			reset-deassert-us = <80000>;
-			vddio-supply = <&reg_phy_vddio>;
+			vddio-supply = <&vddio0>;
+
+			vddio0: vddio-regulator {
+				regulator-min-microvolt = <1800000>;
+				regulator-max-microvolt = <1800000>;
+			};
 		};
 
 		ethphy1: ethernet-phy@1 {
@@ -149,7 +147,12 @@
 			reset-gpios = <&gpio4 3 GPIO_ACTIVE_LOW>;
 			reset-assert-us = <20000>;
 			reset-deassert-us = <80000>;
-			vddio-supply = <&reg_phy_vddio>;
+			vddio-supply = <&vddio1>;
+
+			vddio1: vddio-regulator {
+				regulator-min-microvolt = <1800000>;
+				regulator-max-microvolt = <1800000>;
+			};
 		};
 	};
 };

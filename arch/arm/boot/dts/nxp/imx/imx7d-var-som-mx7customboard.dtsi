@@ -223,9 +223,8 @@
 
 /* DEBUG */
 &uart1 {
-	pinctrl-names = "default", "sleep";
+	pinctrl-names = "default";
 	pinctrl-0 = <&pinctrl_uart1>;
-	pinctrl-1 = <&pinctrl_uart1_sleep>;
 	assigned-clocks = <&clks IMX7D_UART1_ROOT_SRC>;
 	assigned-clock-parents = <&clks IMX7D_OSC_24M_CLK>;
 	status = "okay";
@@ -356,13 +355,6 @@
 		fsl,pins = <
 			MX7D_PAD_UART1_TX_DATA__UART1_DCE_TX	0x79
 			MX7D_PAD_UART1_RX_DATA__UART1_DCE_RX	0x79
-		>;
-	};
-
-	pinctrl_uart1_sleep: uart1sleep-grp {
-		fsl,pins = <
-			MX7D_PAD_UART1_TX_DATA__GPIO4_IO1	0x10
-			MX7D_PAD_UART1_RX_DATA__GPIO4_IO0	0x10
 		>;
 	};
 
